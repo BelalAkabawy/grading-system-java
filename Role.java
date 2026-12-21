@@ -1,0 +1,3 @@
+public enum Role {STUDENT, ADMINISTRATOR, INSTRUCTOR}
+
+//done
